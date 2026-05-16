@@ -1,0 +1,39 @@
+.tech-stack-section { padding: 100px 0; background: var(--bg-color); }
+.stack-grid { display: flex; flex-direction: column; gap: 8rem; }
+
+.stack-title { font-size: 2.5rem; margin-bottom: 4rem; color: white; position: relative; padding-left: 2rem; }
+.stack-title::before { content: ''; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 4px; height: 100%; background: var(--primary); border-radius: 4px; }
+
+.stack-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.stack-card {
+  padding: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.stack-card:hover { transform: scale(1.05); border-color: var(--accent-blue); }
+.item-icon { font-size: 2rem; }
+.item-info h4 { font-size: 1.2rem; margin-bottom: 0.3rem; color: white; }
+.item-info p { font-size: 0.8rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px; }
+
+.glow-hover {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(0, 229, 255, 0.1) 0%, transparent 70%);
+  opacity: 0;
+  transition: 0.3s;
+}
+.stack-card:hover .glow-hover { opacity: 1; }
+
+@media (max-width: 768px) {
+  .stack-title { font-size: 2rem; }
+}

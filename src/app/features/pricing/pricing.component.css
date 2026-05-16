@@ -1,0 +1,81 @@
+.pricing-section { background: var(--bg-accent); }
+.toggle-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+.toggle-container span { color: var(--text-secondary); font-weight: 600; font-size: 0.9rem; transition: 0.3s; }
+.toggle-container span.active { color: white; }
+.discount { font-size: 0.7rem; background: var(--accent-pink); color: white; padding: 2px 8px; border-radius: 20px; margin-left: 5px; }
+
+.toggle-switch {
+  width: 60px;
+  height: 30px;
+  background: var(--glass-border);
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+}
+.switch-dot {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 22px;
+  height: 22px;
+  background: var(--primary);
+  border-radius: 50%;
+  transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.switch-dot.yearly { left: 34px; background: var(--accent-blue); }
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  margin-top: 5rem;
+}
+.pricing-card {
+  padding: 3.5rem 2.5rem;
+  text-align: center;
+  position: relative;
+  transition: var(--transition-medium);
+}
+.pricing-card:hover { transform: translateY(-10px); }
+.pricing-card.featured {
+  border-color: var(--primary);
+  background: rgba(108, 99, 255, 0.08);
+  box-shadow: 0 20px 50px rgba(108, 99, 255, 0.2);
+}
+.featured-badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--primary);
+  color: white;
+  padding: 6px 20px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.plan-name { font-size: 1.5rem; margin-bottom: 1.5rem; }
+.price { margin-bottom: 1.5rem; }
+.currency { font-size: 1.5rem; vertical-align: top; margin-right: 4px; }
+.amount { font-size: 4rem; font-weight: 800; }
+.period { color: var(--text-secondary); }
+.plan-desc { color: var(--text-secondary); margin-bottom: 2.5rem; font-size: 0.9rem; }
+
+.plan-features { list-style: none; text-align: left; margin-bottom: 3rem; }
+.plan-features li { margin-bottom: 1rem; color: var(--text-primary); font-size: 0.95rem; }
+.check { color: var(--accent-blue); margin-right: 10px; font-weight: bold; }
+
+.btn-premium { width: 100%; }
+
+@media (max-width: 768px) {
+  .pricing-grid { grid-template-columns: 1fr; }
+}

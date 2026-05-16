@@ -1,0 +1,28 @@
+.results-dashboard { padding: 120px 0; background: var(--bg-color); }
+.section-header { text-align: center; margin-bottom: 6rem; }
+
+.dashboard-wrapper {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  padding: 5rem;
+  gap: 5rem;
+  align-items: center;
+}
+
+.db-metrics { display: flex; flex-direction: column; gap: 3rem; }
+.db-card { display: flex; flex-direction: column; gap: 0.5rem; }
+.db-val { font-size: 2.5rem; font-weight: 800; color: white; }
+.db-lab { font-size: 0.8rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 2px; }
+.db-trend { font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 20px; width: fit-content; }
+.db-trend.up { background: rgba(0, 229, 255, 0.1); color: var(--accent-blue); }
+
+.db-visual { height: 300px; display: flex; align-items: flex-end; }
+.chart-container { display: flex; align-items: flex-end; gap: 1.5rem; width: 100%; height: 100%; padding-bottom: 2rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+.chart-bar { flex: 1; background: linear-gradient(to top, var(--primary), var(--accent-blue)); border-radius: 4px; animation: growBar 2s cubic-bezier(0.1, 0, 0.2, 1); }
+
+@keyframes growBar { from { height: 0; } }
+
+@media (max-width: 992px) {
+  .dashboard-wrapper { grid-template-columns: 1fr; padding: 3rem; }
+  .db-metrics { flex-direction: row; flex-wrap: wrap; }
+}

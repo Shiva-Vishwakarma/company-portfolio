@@ -1,0 +1,32 @@
+<section class="cs-overview">
+  <div class="container">
+    <div class="overview-grid">
+      <div class="overview-content">
+        <h4 class="subtitle">The Mission</h4>
+        <h2 class="title">Revolutionizing Digital <span class="gradient-text">Finance</span></h2>
+        <p class="desc">
+          The primary objective was to replace a legacy banking system with a modern, 
+          scalable, and highly secure digital platform capable of handling millions of 
+          real-time transactions while providing predictive financial insights.
+        </p>
+        <div class="key-objectives">
+          <div class="obj-item" *ngFor="let obj of objectives">
+            <span class="icon">⚡</span>
+            <span>{{ obj }}</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="overview-cards">
+        <div class="info-card glass-card">
+          <h3>The Challenge</h3>
+          <p>Outdated infrastructure leading to high latency and security vulnerabilities.</p>
+        </div>
+        <div class="info-card glass-card accent">
+          <h3>The Solution</h3>
+          <p>A cloud-native microservices architecture with integrated AI analytics.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

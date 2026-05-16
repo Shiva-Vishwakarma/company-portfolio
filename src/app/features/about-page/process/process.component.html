@@ -1,0 +1,20 @@
+<section class="process-section">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Our Method</h4>
+      <h2 class="title">Futuristic <span class="gradient-text">Workflow</span></h2>
+    </div>
+    
+    <div class="process-grid">
+      <div class="process-card" *ngFor="let step of steps; let i = index">
+        <div class="step-number">{{ i + 1 }}</div>
+        <div class="card-content glass-card">
+          <div class="icon">{{ step.icon }}</div>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.description }}</p>
+        </div>
+        <div class="connector" *ngIf="i < steps.length - 1"></div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,38 @@
+.careers-section { padding: 120px 0; background: var(--bg-color); }
+
+.careers-banner {
+  padding: 5rem;
+  border-color: var(--primary);
+  background: linear-gradient(135deg, rgba(108, 99, 255, 0.05), transparent);
+}
+
+.cb-content { text-align: center; }
+.cb-content .title { font-size: 3rem; margin-bottom: 2rem; }
+.cb-content p { color: var(--text-secondary); font-size: 1.15rem; line-height: 1.7; margin-bottom: 4rem; max-width: 800px; margin: 0 auto 4rem; }
+
+.job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.job-item {
+  padding: 2rem 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  transition: 0.3s;
+}
+
+.job-item:hover { border-color: var(--accent-blue); transform: translateX(10px); }
+
+.job-info h4 { font-size: 1.25rem; color: white; margin-bottom: 0.5rem; }
+.job-info p { color: var(--text-secondary); font-size: 0.9rem; }
+
+@media (max-width: 768px) {
+  .careers-banner { padding: 3rem 1.5rem; }
+  .job-item { flex-direction: column; gap: 2rem; text-align: center; }
+}

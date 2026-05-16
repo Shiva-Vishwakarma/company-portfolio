@@ -1,0 +1,23 @@
+<section class="team-grid-section">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">The Experts</h4>
+      <h2 class="title">Global <span class="gradient-text">Engineering Team</span></h2>
+    </div>
+    
+    <div class="team-grid">
+      <div class="member-card glass-card" *ngFor="let member of members">
+        <div class="member-photo">
+          <img [src]="member.image" [alt]="member.name">
+        </div>
+        <div class="member-info">
+          <h3>{{ member.name }}</h3>
+          <p class="role">{{ member.role }}</p>
+          <div class="tech-stack">
+            <span *ngFor="let tech of member.tech">{{ tech }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

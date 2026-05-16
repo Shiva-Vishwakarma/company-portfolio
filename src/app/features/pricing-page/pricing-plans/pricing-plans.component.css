@@ -1,0 +1,52 @@
+.pricing-plans { padding: 80px 0; background: var(--bg-color); }
+.plans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; align-items: stretch; }
+
+.plan-card {
+  padding: 4rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.plan-card:hover { transform: translateY(-20px); border-color: var(--primary); }
+.plan-card.featured { border-color: var(--primary); background: rgba(108, 99, 255, 0.03); scale: 1.05; z-index: 2; }
+
+.popular-tag {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--primary);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 6px 20px;
+  border-radius: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.p-header { margin-bottom: 2.5rem; text-align: center; }
+.p-name { font-size: 1.8rem; margin-bottom: 0.8rem; }
+.p-desc { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5; }
+
+.p-price { text-align: center; margin-bottom: 3rem; }
+.p-price .currency { font-size: 1.5rem; vertical-align: top; margin-top: 10px; display: inline-block; color: var(--text-secondary); }
+.p-price .amount { font-size: 4rem; font-weight: 800; color: white; }
+.p-price .period { color: var(--text-secondary); }
+
+.p-features { list-style: none; flex: 1; margin-bottom: 3.5rem; display: flex; flex-direction: column; gap: 1.2rem; }
+.p-features li { display: flex; gap: 1rem; color: var(--text-secondary); font-size: 0.95rem; }
+.p-features li .check { color: var(--accent-blue); font-weight: 700; }
+
+.plan-card button { width: 100%; }
+
+@media (max-width: 1100px) {
+  .plans-grid { grid-template-columns: 1fr 1fr; }
+  .plan-card.featured { scale: 1; }
+}
+
+@media (max-width: 768px) {
+  .plans-grid { grid-template-columns: 1fr; }
+}

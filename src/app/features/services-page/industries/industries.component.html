@@ -1,0 +1,16 @@
+<section class="industries-section">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Verticals</h4>
+      <h2 class="title">Industries We <span class="gradient-text">Empower</span></h2>
+    </div>
+    
+    <div class="industries-bento">
+      <div class="industry-card glass-card" *ngFor="let ind of industries">
+        <div class="ind-icon">{{ ind.icon }}</div>
+        <h3>{{ ind.name }}</h3>
+        <p>{{ ind.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>

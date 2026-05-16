@@ -1,0 +1,21 @@
+<section class="projects-grid-section">
+  <div class="container">
+    <div class="projects-bento">
+      <div *ngFor="let p of projects; let i = index" class="project-card glass-card" [class]="'item-' + (i % 5 + 1)">
+        <div class="project-image">
+          <img [src]="p.image" [alt]="p.title">
+          <div class="project-overlay">
+            <button class="btn-premium btn-icon">👁️</button>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="p-category">{{ p.category }}</div>
+          <h3>{{ p.title }}</h3>
+          <div class="p-tech">
+            <span *ngFor="let t of p.tech">{{ t }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

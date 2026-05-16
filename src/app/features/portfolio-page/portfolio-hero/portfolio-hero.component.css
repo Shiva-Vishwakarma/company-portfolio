@@ -1,0 +1,77 @@
+.portfolio-hero {
+  min-height: 80vh;
+  padding: 180px 0 100px;
+  position: relative;
+  background: var(--bg-color);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.glow-orb-purple {
+  position: absolute;
+  top: -10%;
+  left: 20%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(108, 99, 255, 0.1) 0%, transparent 70%);
+  filter: blur(80px);
+}
+
+.glow-orb-blue {
+  position: absolute;
+  bottom: -10%;
+  right: 10%;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.1) 0%, transparent 70%);
+  filter: blur(80px);
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 5rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.subtitle { color: var(--accent-pink); text-transform: uppercase; letter-spacing: 4px; font-size: 0.9rem; margin-bottom: 1.5rem; }
+.title { font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1.2; margin-bottom: 2rem; }
+.description { color: var(--text-secondary); font-size: 1.2rem; max-width: 600px; margin-bottom: 3.5rem; line-height: 1.6; }
+.hero-btns { display: flex; gap: 1.5rem; }
+
+.hero-visual { position: relative; height: 400px; }
+.mockup-stack { position: relative; width: 100%; height: 100%; perspective: 1000px; }
+
+.mockup {
+  position: absolute;
+  width: 80%;
+  height: 300px;
+  padding: 10px;
+  border-radius: 12px;
+  transition: 0.5s;
+}
+
+.m-header { height: 15px; background: rgba(255,255,255,0.1); border-radius: 4px; margin-bottom: 10px; width: 40%; }
+.m-body { flex: 1; background: rgba(255,255,255,0.02); border-radius: 4px; height: calc(100% - 35px); }
+
+.item-1 { transform: rotateY(-20deg) translateZ(50px); top: 0; left: 0; z-index: 3; }
+.item-2 { transform: rotateY(-15deg) translateZ(0); top: 50px; left: 100px; z-index: 2; opacity: 0.6; }
+.item-3 { transform: rotateY(-10deg) translateZ(-50px); top: 100px; left: 200px; z-index: 1; opacity: 0.3; }
+
+.portfolio-hero:hover .item-1 { transform: rotateY(-10deg) translateZ(80px) translateY(-20px); }
+.portfolio-hero:hover .item-2 { transform: rotateY(-5deg) translateZ(20px) translateY(20px); }
+
+@media (max-width: 992px) {
+  .hero-container { grid-template-columns: 1fr; text-align: center; }
+  .hero-content { display: flex; flex-direction: column; align-items: center; }
+  .hero-visual { display: none; }
+}

@@ -1,0 +1,11 @@
+<section class="trust-metrics">
+  <div class="container">
+    <div class="metrics-grid">
+      <div class="metric-card glass-card" *ngFor="let stat of stats">
+        <div class="metric-value">{{ stat.value }}</div>
+        <div class="metric-label">{{ stat.label }}</div>
+        <div class="metric-line"></div>
+      </div>
+    </div>
+  </div>
+</section>

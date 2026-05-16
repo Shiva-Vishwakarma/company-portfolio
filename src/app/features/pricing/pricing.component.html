@@ -1,0 +1,39 @@
+<section id="pricing" class="pricing-section">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Pricing Plans</h4>
+      <h2 class="title">Scalable Solutions for <span class="gradient-text">Every Need</span></h2>
+      
+      <div class="toggle-container">
+        <span [class.active]="!isYearly()">Monthly</span>
+        <div class="toggle-switch" (click)="isYearly.set(!isYearly())">
+          <div class="switch-dot" [class.yearly]="isYearly()"></div>
+        </div>
+        <span [class.active]="isYearly()">Yearly <span class="discount">Save 20%</span></span>
+      </div>
+    </div>
+    
+    <div class="pricing-grid">
+      <div *ngFor="let plan of plans" class="pricing-card glass-card" [class.featured]="plan.featured">
+        <div *ngIf="plan.featured" class="featured-badge">Most Popular</div>
+        <h3 class="plan-name">{{ plan.name }}</h3>
+        <div class="price">
+          <span class="currency">$</span>
+          <span class="amount">{{ isYearly() ? plan.yearlyPrice : plan.monthlyPrice }}</span>
+          <span class="period">/{{ isYearly() ? 'yr' : 'mo' }}</span>
+        </div>
+        <p class="plan-desc">{{ plan.description }}</p>
+        
+        <ul class="plan-features">
+          <li *ngFor="let feature of plan.features">
+            <span class="check">✓</span> {{ feature }}
+          </li>
+        </ul>
+        
+        <button class="btn-premium" [class.btn-primary]="plan.featured" [class.btn-outline]="!plan.featured">
+          Get Started
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

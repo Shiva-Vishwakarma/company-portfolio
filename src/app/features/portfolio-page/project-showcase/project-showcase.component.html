@@ -1,0 +1,30 @@
+<section class="project-showcase">
+  <div class="container">
+    <div class="showcase-header">
+      <h4 class="subtitle">Deep Dive</h4>
+      <h2 class="title">Immersive Case <span class="gradient-text">Studies</span></h2>
+    </div>
+    
+    <div class="showcase-content">
+      <div class="showcase-item" *ngFor="let s of showcases">
+        <div class="showcase-info">
+          <h3>{{ s.title }}</h3>
+          <p>{{ s.description }}</p>
+          <div class="metrics">
+            <div class="metric" *ngFor="let m of s.metrics">
+              <span class="m-val">{{ m.value }}</span>
+              <span class="m-label">{{ m.label }}</span>
+            </div>
+          </div>
+          <button class="btn-premium btn-primary">View Full Case Study</button>
+        </div>
+        <div class="showcase-visual glass-card">
+          <div class="visual-inner">
+            <img [src]="s.image" [alt]="s.title">
+            <div class="hologram-ui"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

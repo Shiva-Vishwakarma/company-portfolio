@@ -1,0 +1,17 @@
+<section class="filter-section">
+  <div class="container">
+    <div class="filter-bar glass-card">
+      <div class="filter-tabs">
+        <button 
+          *ngFor="let cat of categories" 
+          (click)="setActiveCategory(cat)"
+          [class.active]="activeCategory() === cat"
+          class="filter-tab"
+        >
+          {{ cat }}
+          <div class="active-indicator" *ngIf="activeCategory() === cat"></div>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

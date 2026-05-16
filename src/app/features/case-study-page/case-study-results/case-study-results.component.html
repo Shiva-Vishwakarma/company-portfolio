@@ -1,0 +1,16 @@
+<section class="cs-results">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Impact</h4>
+      <h2 class="title">Business <span class="gradient-text">Transformation</span></h2>
+    </div>
+    
+    <div class="results-grid">
+      <div class="result-card glass-card" *ngFor="let res of results">
+        <div class="res-val">{{ res.value }}</div>
+        <div class="res-label">{{ res.label }}</div>
+        <div class="res-desc">{{ res.desc }}</div>
+      </div>
+    </div>
+  </div>
+</section>

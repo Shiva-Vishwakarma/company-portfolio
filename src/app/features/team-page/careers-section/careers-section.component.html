@@ -1,0 +1,23 @@
+<section class="careers-section">
+  <div class="container">
+    <div class="careers-banner glass-card">
+      <div class="cb-content">
+        <h2 class="title">Join Our <span class="gradient-text">Mission</span></h2>
+        <p>
+          We are always looking for passionate engineers, designers, and visionaries 
+          to help us build the future. Explore our open positions and find your next challenge.
+        </p>
+        
+        <div class="job-list">
+          <div class="job-item glass-card" *ngFor="let job of jobs">
+            <div class="job-info">
+              <h4>{{ job.title }}</h4>
+              <p>{{ job.type }} • {{ job.location }}</p>
+            </div>
+            <button class="btn-premium btn-outline">Apply Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

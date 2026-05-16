@@ -1,0 +1,32 @@
+.mv-section { padding: 100px 0; background: var(--bg-color); }
+.mv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+
+.mv-card {
+  padding: 5rem 4rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition-medium);
+}
+
+.mv-card:hover { transform: translateY(-15px); border-color: var(--primary); }
+.mission:hover { border-color: var(--accent-blue); }
+.vision:hover { border-color: var(--accent-pink); }
+
+.card-icon { font-size: 4rem; margin-bottom: 2rem; display: block; }
+.mv-card h3 { font-size: 2.5rem; margin-bottom: 1.5rem; font-family: var(--font-heading); }
+.mv-card p { font-size: 1.2rem; color: var(--text-secondary); line-height: 1.6; position: relative; z-index: 1; }
+
+.card-bg-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(108, 99, 255, 0.1), transparent 70%);
+  opacity: 0;
+  transition: 0.5s;
+}
+.mv-card:hover .card-bg-glow { opacity: 1; }
+
+@media (max-width: 768px) {
+  .mv-grid { grid-template-columns: 1fr; }
+  .mv-card { padding: 3rem 2rem; }
+}

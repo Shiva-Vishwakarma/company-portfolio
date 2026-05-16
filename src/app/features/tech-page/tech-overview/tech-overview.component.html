@@ -1,0 +1,21 @@
+<section class="tech-overview">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Our Capabilities</h4>
+      <h2 class="title">Technical <span class="gradient-text">Ecosystem</span></h2>
+    </div>
+    
+    <div class="tech-bento">
+      <div class="bento-card glass-card" *ngFor="let cat of categories; let i = index" [class]="'item-' + (i + 1)">
+        <div class="card-icon">{{ cat.icon }}</div>
+        <div class="card-info">
+          <h3>{{ cat.name }}</h3>
+          <p>{{ cat.desc }}</p>
+          <div class="card-tags">
+            <span *ngFor="let tag of cat.tags">{{ tag }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,108 @@
+<section id="home" class="hero-section" (mousemove)="onMouseMove($event)">
+  <div class="hero-bg">
+    <div class="grid-overlay"></div>
+    <div class="glow-follow" [style.left.px]="mouseX()" [style.top.px]="mouseY()"></div>
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+  </div>
+  
+  <div class="container hero-container">
+    <div class="hero-content" [@staggerFade]>
+      <div class="top-meta">
+        <span class="status-indicator">
+          <span class="pulse-dot"></span> System Live: Global Edge
+        </span>
+        <span class="divider"></span>
+        <span class="award-badge">Awarded #1 IT Partner 2024</span>
+      </div>
+
+      <h1 class="hero-title">
+        The Future of <span class="gradient-text">Enterprise</span> <br>
+        Engineering & <span class="accent-glow">AI</span>
+      </h1>
+
+      <p class="hero-p">
+        Nexus IT empowers Fortune 500 companies and visionary startups with 
+        high-performance software, cloud-native infrastructure, and bespoke AI ecosystems.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn-premium btn-primary">
+          <span class="btn-text">Consult Our Experts</span>
+          <span class="btn-icon">→</span>
+        </button>
+        <button class="btn-premium btn-outline">
+          <span class="btn-text">Explore Solutions</span>
+        </button>
+      </div>
+
+      <!-- Tech Badges -->
+      <div class="tech-badges">
+        <div class="tech-badge glass-card" *ngFor="let tech of ['AWS', 'Azure', 'GCP', 'Nvidia']">
+          {{ tech }}
+        </div>
+      </div>
+
+      <div class="hero-trust">
+        <span class="trust-label">Trusted by Innovation Leaders</span>
+        <div class="trust-icons">
+          <div class="trust-item">MICROSOFT</div>
+          <div class="trust-item">STRIPE</div>
+          <div class="trust-item">TESLA</div>
+          <div class="trust-item">ADOBE</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="hero-visual">
+      <div class="tech-canvas animate-float">
+        <div class="core-node">
+          <div class="node-rings">
+            <div class="ring"></div>
+            <div class="ring"></div>
+            <div class="ring"></div>
+          </div>
+          <div class="node-core">NEXUS</div>
+        </div>
+        
+        <div class="data-stream stream-1"></div>
+        <div class="data-stream stream-2"></div>
+        
+        <!-- Floating UI Cards -->
+        <div class="floating-stat stat-1 glass-card">
+          <div class="stat-icon">📊</div>
+          <div class="stat-data">
+            <span class="stat-label">System Performance</span>
+            <span class="stat-value">99.98%</span>
+          </div>
+        </div>
+        
+        <div class="floating-stat stat-2 glass-card">
+          <div class="stat-icon">🤖</div>
+          <div class="stat-data">
+            <span class="stat-label">AI Accuracy</span>
+            <span class="stat-value">94.2%</span>
+          </div>
+        </div>
+
+        <div class="system-logs glass-card">
+          <div class="log-header">
+            <div class="log-dot red"></div>
+            <div class="log-dot yellow"></div>
+            <div class="log-dot green"></div>
+          </div>
+          <div class="log-line">Initializing AI Core...</div>
+          <div class="log-line">Connecting to Edge Nodes...</div>
+          <div class="log-line success">Deployment Successful.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="scroll-indicator">
+    <div class="mouse">
+      <div class="wheel"></div>
+    </div>
+    <span>Discover Excellence</span>
+  </div>
+</section>

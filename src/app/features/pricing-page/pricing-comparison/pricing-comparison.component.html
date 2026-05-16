@@ -1,0 +1,28 @@
+<section class="pricing-comparison">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="title">Compare <span class="gradient-text">Features</span></h2>
+    </div>
+    
+    <div class="comparison-table-wrapper glass-card">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Starter</th>
+            <th>Professional</th>
+            <th>Enterprise</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let row of comparisonRows">
+            <td class="feature-name">{{ row.name }}</td>
+            <td>{{ row.starter }}</td>
+            <td>{{ row.pro }}</td>
+            <td>{{ row.enterprise }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>

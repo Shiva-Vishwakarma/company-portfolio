@@ -1,0 +1,42 @@
+<section id="testimonials" class="testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Global Impact</h4>
+      <h2 class="title">What our <span class="gradient-text">Partners</span> say</h2>
+    </div>
+    
+    <div class="testimonials-slider">
+      <div class="slider-track">
+        <div *ngFor="let t of testimonials" class="testimonial-card glass-card">
+          <div class="quote-header">
+            <div class="client-brand">{{ t.brand }}</div>
+            <div class="rating">★★★★★</div>
+          </div>
+          <p class="testimonial-text">{{ t.text }}</p>
+          <div class="testimonial-user">
+            <img [src]="t.avatar" [alt]="t.name">
+            <div class="user-info">
+              <strong>{{ t.name }}</strong>
+              <span>{{ t.role }}</span>
+            </div>
+          </div>
+        </div>
+        <!-- Duplicate for infinite effect -->
+        <div *ngFor="let t of testimonials" class="testimonial-card glass-card">
+          <div class="quote-header">
+            <div class="client-brand">{{ t.brand }}</div>
+            <div class="rating">★★★★★</div>
+          </div>
+          <p class="testimonial-text">{{ t.text }}</p>
+          <div class="testimonial-user">
+            <img [src]="t.avatar" [alt]="t.name">
+            <div class="user-info">
+              <strong>{{ t.name }}</strong>
+              <span>{{ t.role }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

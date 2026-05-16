@@ -1,0 +1,50 @@
+.leadership-section { padding: 120px 0; background: var(--bg-accent); }
+.section-header { text-align: center; margin-bottom: 6rem; }
+
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+}
+
+.leader-card {
+  padding: 4rem 2.5rem;
+  text-align: center;
+  transition: 0.5s;
+}
+
+.leader-card:hover { transform: translateY(-15px); border-color: var(--primary); }
+
+.profile-frame {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 2.5rem;
+  position: relative;
+  padding: 8px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.1);
+}
+
+.profile-frame img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+
+.frame-glow {
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 2px solid var(--primary);
+  opacity: 0;
+  transition: 0.5s;
+}
+.leader-card:hover .frame-glow { opacity: 1; transform: scale(1.1); }
+
+.name { font-size: 1.5rem; margin-bottom: 0.5rem; color: white; }
+.role { color: var(--accent-blue); font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px; margin-bottom: 1.5rem; }
+.bio { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; margin-bottom: 2rem; }
+
+.expert-tags { display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap; }
+.expert-tags span { font-size: 0.7rem; color: white; background: rgba(255,255,255,0.05); padding: 5px 12px; border-radius: 20px; }
+
+@media (max-width: 992px) {
+  .leadership-grid { grid-template-columns: 1fr; }
+  .leader-card { max-width: 450px; margin: 0 auto; }
+}

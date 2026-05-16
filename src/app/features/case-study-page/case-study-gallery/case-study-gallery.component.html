@@ -1,0 +1,15 @@
+<section class="cs-gallery">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Interface</h4>
+      <h2 class="title">Visual <span class="gradient-text">Showcase</span></h2>
+    </div>
+    
+    <div class="gallery-grid">
+      <div class="gallery-item glass-card" *ngFor="let img of images">
+        <img [src]="img" alt="System Screen">
+        <div class="img-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>

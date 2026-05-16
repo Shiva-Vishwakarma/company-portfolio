@@ -1,0 +1,17 @@
+<section class="achievements-section">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Our Success</h4>
+      <h2 class="title">Awards & <span class="gradient-text">Recognition</span></h2>
+    </div>
+    
+    <div class="awards-grid">
+      <div class="award-card glass-card" *ngFor="let award of awards">
+        <div class="award-year">{{ award.year }}</div>
+        <h3>{{ award.title }}</h3>
+        <p>{{ award.org }}</p>
+        <div class="award-badge">🎖️</div>
+      </div>
+    </div>
+  </div>
+</section>

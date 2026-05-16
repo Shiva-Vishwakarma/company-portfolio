@@ -1,0 +1,4 @@
+/* HomeComponent styles */
+:host {
+  display: block;
+}

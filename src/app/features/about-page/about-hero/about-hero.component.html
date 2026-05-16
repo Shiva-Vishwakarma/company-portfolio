@@ -1,0 +1,30 @@
+<section class="about-hero" (mousemove)="onMouseMove($event)">
+  <div class="hero-bg">
+    <div class="glow-orb" [style.left.px]="mouseX()" [style.top.px]="mouseY()"></div>
+    <div class="particles"></div>
+  </div>
+  
+  <div class="container hero-container">
+    <div class="hero-content">
+      <h4 class="subtitle">Who We Are</h4>
+      <h1 class="title">Building The <span class="gradient-text">Future</span> With Technology</h1>
+      <p class="description">
+        Nexus IT is a vanguard of digital innovation, transforming complex business challenges 
+        into elegant, scalable, and high-performance technological solutions.
+      </p>
+      <div class="hero-btns">
+        <button class="btn-premium btn-primary">Our Services</button>
+        <button class="btn-premium btn-outline">Contact Us</button>
+      </div>
+    </div>
+    
+    <div class="hero-visual">
+      <div class="tech-card-stack">
+        <div class="tech-card glass-card card-1">Innovation</div>
+        <div class="tech-card glass-card card-2">Excellence</div>
+        <div class="tech-card glass-card card-3">Scalability</div>
+      </div>
+      <div class="hologram-effect"></div>
+    </div>
+  </div>
+</section>

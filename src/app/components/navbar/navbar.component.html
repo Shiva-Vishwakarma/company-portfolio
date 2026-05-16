@@ -1,0 +1,29 @@
+<nav class="navbar" [class.scrolled]="isScrolled()">
+  <div class="scroll-progress-bar" [style.width.%]="scrollProgress()"></div>
+  <div class="container nav-container">
+    <div class="logo" routerLink="/">
+      <div class="logo-icon"></div>
+      <span class="logo-text">NEXUS<span class="dot">.</span>IT</span>
+    </div>
+
+    <ul class="nav-links" [class.mobile-open]="isMobileMenuOpen()">
+      <li><a routerLink="/" fragment="home" [class.active]="activeSection() === 'home'">Home</a></li>
+      <li><a routerLink="/about" [class.active]="activeSection() === 'about'">About</a></li>
+      <li><a routerLink="/services" [class.active]="activeSection() === 'services'">Services</a></li>
+      <li><a routerLink="/testimonials" [class.active]="activeSection() === 'testimonials'">Testimonials</a></li>
+      <li><a routerLink="/portfolio" [class.active]="activeSection() === 'portfolio'">Portfolio</a></li>
+      <li><a routerLink="/technologies" [class.active]="activeSection() === 'technologies'">Technologies</a></li>
+      <li><a routerLink="/pricing" [class.active]="activeSection() === 'pricing'">Pricing</a></li>
+      <li><a routerLink="/team" [class.active]="activeSection() === 'team'">Team</a></li>
+      <li><a routerLink="/blog" [class.active]="activeSection() === 'blog'">Blog</a></li>
+      <li><a routerLink="/" fragment="contact" [class.active]="activeSection() === 'contact'">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="btn-premium btn-nav" routerLink="/" fragment="contact">Get Started</button>
+      <div class="mobile-toggle" (click)="isMobileMenuOpen.set(!isMobileMenuOpen())">
+        <span [class.open]="isMobileMenuOpen()"></span>
+      </div>
+    </div>
+  </div>
+</nav>

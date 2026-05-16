@@ -1,0 +1,43 @@
+.project-showcase { padding: 120px 0; background: var(--bg-accent); }
+.showcase-header { text-align: center; margin-bottom: 8rem; }
+
+.showcase-item {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 6rem;
+  align-items: center;
+  margin-bottom: 15rem;
+}
+
+.showcase-info h3 { font-size: 3rem; margin-bottom: 2rem; line-height: 1.1; }
+.showcase-info p { color: var(--text-secondary); font-size: 1.15rem; line-height: 1.7; margin-bottom: 3.5rem; }
+
+.metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-bottom: 4rem; }
+.metric { display: flex; flex-direction: column; }
+.m-val { font-size: 2rem; font-weight: 800; color: var(--accent-blue); font-family: var(--font-accent); }
+.m-label { font-size: 0.75rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 1px; }
+
+.showcase-visual {
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+  padding: 1.5rem;
+}
+
+.visual-inner { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 12px; }
+.visual-inner img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+.showcase-item:hover .visual-inner img { transform: scale(1.05); }
+
+.hologram-ui {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(45deg, rgba(108, 99, 255, 0.1), transparent);
+  pointer-events: none;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+@media (max-width: 992px) {
+  .showcase-item { grid-template-columns: 1fr; gap: 4rem; text-align: center; }
+  .showcase-visual { height: 350px; }
+  .metrics { justify-content: center; }
+}

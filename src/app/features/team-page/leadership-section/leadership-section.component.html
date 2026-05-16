@@ -1,0 +1,25 @@
+<section class="leadership-section">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Executive Minds</h4>
+      <h2 class="title">Our <span class="gradient-text">Leadership</span></h2>
+    </div>
+    
+    <div class="leadership-grid">
+      <div class="leader-card glass-card" *ngFor="let leader of leaders">
+        <div class="profile-frame">
+          <img [src]="leader.image" [alt]="leader.name">
+          <div class="frame-glow"></div>
+        </div>
+        <div class="leader-info">
+          <h3 class="name">{{ leader.name }}</h3>
+          <p class="role">{{ leader.role }}</p>
+          <p class="bio">{{ leader.bio }}</p>
+          <div class="expert-tags">
+            <span *ngFor="let tag of leader.tags">{{ tag }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

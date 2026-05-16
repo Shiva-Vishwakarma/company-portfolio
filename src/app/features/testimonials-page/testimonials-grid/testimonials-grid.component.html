@@ -1,0 +1,25 @@
+<section class="testimonials-grid">
+  <div class="container">
+    <div class="filter-bar glass-card">
+      <button *ngFor="let f of filters" 
+              [class.active]="activeFilter() === f"
+              (click)="setFilter(f)">{{ f }}</button>
+    </div>
+    
+    <div class="masonry-grid">
+      <div class="testimonial-card glass-card" *ngFor="let t of filteredTestimonials()">
+        <div class="t-rating">
+          <span *ngFor="let s of [1,2,3,4,5]">⭐</span>
+        </div>
+        <p class="t-text">{{ t.text }}</p>
+        <div class="t-footer">
+          <div class="t-client">
+            <h4>{{ t.name }}</h4>
+            <p>{{ t.role }}</p>
+          </div>
+          <div class="t-cat">{{ t.category }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

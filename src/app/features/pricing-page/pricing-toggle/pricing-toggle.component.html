@@ -1,0 +1,14 @@
+<section class="pricing-toggle-section">
+  <div class="container">
+    <div class="toggle-wrapper">
+      <span [class.active]="!isYearly()" (click)="setYearly(false)">Monthly</span>
+      <div class="toggle-switch" (click)="toggle()">
+        <div class="switch-ball" [class.yearly]="isYearly()"></div>
+      </div>
+      <span [class.active]="isYearly()" (click)="setYearly(true)">
+        Yearly
+        <span class="save-badge">Save 20%</span>
+      </span>
+    </div>
+  </div>
+</section>

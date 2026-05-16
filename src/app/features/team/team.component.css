@@ -1,0 +1,51 @@
+.team-section { background: var(--bg-color); }
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+.team-card {
+  padding: 1rem;
+  transition: var(--transition-medium);
+}
+.member-image {
+  width: 100%;
+  height: 350px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+.member-image img { width: 100%; height: 100%; object-fit: cover; transition: var(--transition-slow); }
+.team-card:hover .member-image img { transform: scale(1.1); }
+
+.member-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(108, 99, 255, 0.4);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: var(--transition-medium);
+}
+.team-card:hover .member-overlay { opacity: 1; }
+
+.social-links { display: flex; gap: 1rem; }
+.social-links a {
+  width: 40px;
+  height: 40px;
+  background: white;
+  color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  transition: var(--transition-medium);
+}
+.social-links a:hover { transform: translateY(-5px); background: var(--accent-blue); color: white; }
+
+.member-info { padding: 1.5rem 0.5rem 0.5rem; text-align: center; }
+.member-info h3 { font-size: 1.3rem; margin-bottom: 5px; }
+.member-info p { color: var(--accent-blue); font-size: 0.9rem; font-weight: 500; }

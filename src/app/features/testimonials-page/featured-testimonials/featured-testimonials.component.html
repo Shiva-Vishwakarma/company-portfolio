@@ -1,0 +1,30 @@
+<section class="featured-testimonials">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Client Stories</h4>
+      <h2 class="title">Featured <span class="gradient-text">Success Stories</span></h2>
+    </div>
+    
+    <div class="featured-grid">
+      <div class="featured-card glass-card" *ngFor="let feat of featured">
+        <div class="feat-content">
+          <div class="quote-icon">"</div>
+          <p class="testimonial">{{ feat.text }}</p>
+          <div class="client-meta">
+            <img [src]="feat.image" [alt]="feat.name">
+            <div class="info">
+              <h4>{{ feat.name }}</h4>
+              <p>{{ feat.role }} &#64; {{ feat.company }}</p>
+            </div>
+          </div>
+        </div>
+        <div class="feat-stats">
+          <div class="f-stat" *ngFor="let s of feat.stats">
+            <span class="s-val">{{ s.val }}</span>
+            <span class="s-lab">{{ s.lab }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

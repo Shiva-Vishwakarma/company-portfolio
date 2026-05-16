@@ -1,0 +1,35 @@
+<section class="cs-hero">
+  <div class="hero-bg">
+    <div class="glow-orb-primary"></div>
+    <div class="glow-orb-accent"></div>
+  </div>
+  
+  <div class="container hero-container">
+    <div class="hero-header">
+      <div class="meta-info">
+        <span class="category">{{ project().category }}</span>
+        <span class="dot"></span>
+        <span class="industry">{{ project().industry }}</span>
+      </div>
+      <h1 class="title">{{ project().title }}</h1>
+      <p class="description">{{ project().description }}</p>
+      
+      <div class="project-tags">
+        <div class="tag glass-card" *ngFor="let tech of project().tech">{{ tech }}</div>
+      </div>
+    </div>
+    
+    <div class="hero-stats glass-card">
+      <div class="stat-item" *ngFor="let meta of project().meta">
+        <span class="label">{{ meta.label }}</span>
+        <span class="value">{{ meta.value }}</span>
+      </div>
+    </div>
+    
+    <div class="hero-visual">
+      <div class="main-mockup glass-card">
+        <img [src]="project().heroImage" alt="Project Preview">
+      </div>
+    </div>
+  </div>
+</section>

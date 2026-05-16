@@ -1,0 +1,13 @@
+<section class="tech-stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card glass-card" *ngFor="let stat of stats">
+        <div class="stat-value">{{ stat.value }}</div>
+        <div class="stat-label">{{ stat.label }}</div>
+        <div class="stat-bar">
+          <div class="bar-fill" [style.width.%]="stat.progress"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

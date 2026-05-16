@@ -1,0 +1,31 @@
+<section id="technologies" class="tech-section">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Our Ecosystem</h4>
+      <h2 class="title">Future-Ready <span class="gradient-text">Tech Stack</span></h2>
+      <p class="description">We leverage the most advanced tools and frameworks to build high-performance solutions.</p>
+    </div>
+
+    <div class="tech-container">
+      <div class="tech-category" *ngFor="let cat of techCategories">
+        <h3>{{ cat.name }}</h3>
+        <div class="tech-grid">
+          <div class="tech-card glass-card" *ngFor="let tech of cat.items">
+            <div class="tech-icon">{{ tech.icon }}</div>
+            <span class="tech-name">{{ tech.name }}</span>
+            <div class="glow-hover"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Infinite Logo Slider -->
+    <div class="tech-marquee">
+      <div class="marquee-content">
+        <span *ngFor="let logo of allTechLogos" class="marquee-item">{{ logo }}</span>
+        <!-- Duplicate for infinite effect -->
+        <span *ngFor="let logo of allTechLogos" class="marquee-item">{{ logo }}</span>
+      </div>
+    </div>
+  </div>
+</section>

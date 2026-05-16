@@ -1,0 +1,23 @@
+<section class="results-dashboard">
+  <div class="container">
+    <div class="section-header">
+      <h4 class="subtitle">Evidence</h4>
+      <h2 class="title">Proven Business <span class="gradient-text">Impact</span></h2>
+    </div>
+    
+    <div class="dashboard-wrapper glass-card">
+      <div class="db-metrics">
+        <div class="db-card" *ngFor="let m of metrics">
+          <div class="db-val">{{ m.val }}</div>
+          <div class="db-lab">{{ m.lab }}</div>
+          <div class="db-trend" [class.up]="m.trend === 'up'">{{ m.trend === 'up' ? '▲' : '▼' }} {{ m.change }}</div>
+        </div>
+      </div>
+      <div class="db-visual">
+        <div class="chart-container">
+          <div class="chart-bar" *ngFor="let h of [40, 60, 45, 80, 55, 90]" [style.height.%]="h"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

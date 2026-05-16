@@ -1,0 +1,42 @@
+.tech-overview { padding: 120px 0; background: var(--bg-accent); }
+.section-header { text-align: center; margin-bottom: 5rem; }
+
+.tech-bento {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 350px);
+  gap: 1.5rem;
+}
+
+.bento-card {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition: 0.5s;
+}
+
+.bento-card:hover { transform: translateY(-15px); border-color: var(--primary); }
+.card-icon { font-size: 3rem; margin-bottom: 2rem; }
+.bento-card h3 { font-size: 1.8rem; margin-bottom: 1rem; color: white; }
+.bento-card p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6; margin-bottom: 2rem; }
+
+.card-tags { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+.card-tags span { font-size: 0.75rem; color: var(--accent-blue); background: rgba(0, 229, 255, 0.05); padding: 5px 12px; border-radius: 4px; border: 1px solid rgba(0, 229, 255, 0.1); }
+
+.item-1 { grid-column: span 2; grid-row: span 1; }
+.item-2 { grid-column: span 1; grid-row: span 1; }
+.item-3 { grid-column: span 1; grid-row: span 1; }
+.item-4 { grid-column: span 1; grid-row: span 1; }
+.item-5 { grid-column: span 2; grid-row: span 1; }
+.item-6 { grid-column: span 1; grid-row: span 1; }
+
+@media (max-width: 1200px) {
+  .tech-bento { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+  .bento-card { grid-column: span 1; height: 350px; }
+}
+
+@media (max-width: 768px) {
+  .tech-bento { grid-template-columns: 1fr; }
+  .bento-card { grid-column: span 1; }
+}

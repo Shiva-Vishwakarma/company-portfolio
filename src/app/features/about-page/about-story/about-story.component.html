@@ -1,0 +1,36 @@
+<section class="story-section">
+  <div class="container">
+    <div class="story-grid">
+      <div class="story-content">
+        <h4 class="subtitle">Our Journey</h4>
+        <h2 class="title">From Vision to <span class="gradient-text">Global Enterprise</span></h2>
+        <p class="description">
+          Founded in 2012, Nexus IT began with a simple mission: to make high-end technology 
+          accessible to businesses of all sizes. What started in a small garage has evolved 
+          into a global leader in digital transformation.
+        </p>
+        
+        <div class="timeline">
+          <div class="timeline-item" *ngFor="let item of timeline">
+            <div class="year">{{ item.year }}</div>
+            <div class="event">
+              <strong>{{ item.title }}</strong>
+              <p>{{ item.description }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="story-visual">
+        <div class="image-collage">
+          <div class="collage-item item-1 glass-card">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=600" alt="Team Work">
+          </div>
+          <div class="collage-item item-2 glass-card">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=600" alt="Server Room">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

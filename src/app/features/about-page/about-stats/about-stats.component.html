@@ -1,0 +1,11 @@
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card glass-card" *ngFor="let stat of stats; let i = index">
+        <div class="stat-number">{{ animatedStats()[i] }}{{ stat.suffix }}</div>
+        <div class="stat-label">{{ stat.label }}</div>
+        <div class="stat-icon">{{ stat.icon }}</div>
+      </div>
+    </div>
+  </div>
+</section>

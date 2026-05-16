@@ -1,0 +1,28 @@
+<section class="detailed-services">
+  <div class="container">
+    <div *ngFor="let s of detailedServices; let i = index" class="service-detail-block" [class.reverse]="i % 2 !== 0">
+      <div class="detail-content">
+        <h4 class="detail-subtitle">{{ s.category }}</h4>
+        <h2 class="detail-title">{{ s.title }}</h2>
+        <p class="detail-desc">{{ s.description }}</p>
+        
+        <ul class="detail-list">
+          <li *ngFor="let item of s.items">
+            <span class="check">✓</span> {{ item }}
+          </li>
+        </ul>
+        
+        <button class="btn-premium btn-outline">Consult Experts</button>
+      </div>
+      
+      <div class="detail-visual">
+        <div class="visual-card glass-card">
+          <div class="visual-placeholder">
+            <div class="glow-effect"></div>
+            <span class="visual-icon">{{ s.icon }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

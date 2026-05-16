@@ -1,0 +1,38 @@
+.filter-section { padding: 40px 0; background: var(--bg-color); position: sticky; top: 80px; z-index: 10; }
+.filter-bar { padding: 0.8rem; border-radius: 50px; display: flex; justify-content: center; }
+
+.filter-tabs { display: flex; gap: 0.5rem; overflow-x: auto; scrollbar-width: none; }
+.filter-tabs::-webkit-scrollbar { display: none; }
+
+.filter-tab {
+  padding: 0.8rem 1.8rem;
+  border: none;
+  background: none;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  position: relative;
+  transition: 0.3s;
+  white-space: nowrap;
+  border-radius: 30px;
+}
+
+.filter-tab:hover { color: white; background: rgba(255,255,255,0.05); }
+.filter-tab.active { color: white; background: var(--primary); box-shadow: 0 10px 20px var(--glow-primary); }
+
+.active-indicator {
+  position: absolute;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 4px;
+  background: white;
+  border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .filter-bar { border-radius: 20px; }
+  .filter-tab { padding: 0.6rem 1.2rem; font-size: 0.8rem; }
+}

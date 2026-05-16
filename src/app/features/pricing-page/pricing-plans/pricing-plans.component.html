@@ -1,0 +1,29 @@
+<section class="pricing-plans">
+  <div class="container">
+    <div class="plans-grid">
+      <div class="plan-card glass-card" *ngFor="let plan of plans" [class.featured]="plan.featured">
+        <div class="popular-tag" *ngIf="plan.featured">Most Popular</div>
+        <div class="p-header">
+          <h3 class="p-name">{{ plan.name }}</h3>
+          <p class="p-desc">{{ plan.desc }}</p>
+        </div>
+        
+        <div class="p-price">
+          <span class="currency">$</span>
+          <span class="amount">{{ plan.price }}</span>
+          <span class="period">/mo</span>
+        </div>
+        
+        <ul class="p-features">
+          <li *ngFor="let f of plan.features">
+            <span class="check">✓</span> {{ f }}
+          </li>
+        </ul>
+        
+        <button class="btn-premium" [class.btn-primary]="plan.featured" [class.btn-outline]="!plan.featured">
+          {{ plan.cta }}
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

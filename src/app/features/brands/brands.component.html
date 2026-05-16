@@ -1,0 +1,16 @@
+<div class="brands-section">
+  <div class="container">
+    <p class="trust-text">Trusted by industry leaders worldwide</p>
+    <div class="marquee">
+      <div class="marquee-content">
+        <span *ngFor="let brand of brands" class="brand-item">
+          {{ brand }}
+        </span>
+        <!-- Duplicate for infinite effect -->
+        <span *ngFor="let brand of brands" class="brand-item">
+          {{ brand }}
+        </span>
+      </div>
+    </div>
+  </div>
+</div>

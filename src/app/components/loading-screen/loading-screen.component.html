@@ -1,0 +1,15 @@
+<div class="loader-wrapper" [class.hidden]="!isLoading()">
+  <div class="loader-content">
+    <div class="logo-container">
+      <div class="logo-orb"></div>
+      <span class="logo-text">NEXUS<span class="dot">.</span>IT</span>
+    </div>
+    <div class="loader-bar-container">
+      <div class="loader-bar" [style.width.%]="progress()"></div>
+    </div>
+    <div class="loader-info">
+      <span class="status-text">{{ statusText() }}</span>
+      <span class="percentage">{{ progress() }}%</span>
+    </div>
+  </div>
+</div>

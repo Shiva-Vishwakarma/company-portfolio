@@ -1,0 +1,43 @@
+.enterprise-section { padding: 120px 0; background: var(--bg-color); }
+
+.enterprise-banner {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 5rem;
+  padding: 5rem;
+  align-items: center;
+  border-color: var(--primary);
+  background: linear-gradient(135deg, rgba(108, 99, 255, 0.05), transparent);
+}
+
+.eb-content .title { font-size: 3rem; margin-bottom: 2rem; }
+.eb-content p { color: var(--text-secondary); font-size: 1.15rem; line-height: 1.7; margin-bottom: 3.5rem; max-width: 600px; }
+
+.eb-visual { position: relative; height: 300px; display: flex; align-items: center; justify-content: center; }
+
+.floating-icons { position: relative; width: 100%; height: 100%; }
+
+.icon-node {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: var(--surface-light);
+  border: 1px solid var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  box-shadow: 0 0 20px var(--glow-primary);
+  animation: float 4s infinite ease-in-out;
+}
+
+.icon-node:nth-child(1) { top: 0; left: 20%; animation-delay: 0s; }
+.icon-node:nth-child(2) { top: 40%; right: 10%; animation-delay: 1s; }
+.icon-node:nth-child(3) { bottom: 0; left: 30%; animation-delay: 2s; }
+
+@media (max-width: 992px) {
+  .enterprise-banner { grid-template-columns: 1fr; padding: 3rem; text-align: center; }
+  .eb-content p { margin: 0 auto 3.5rem; }
+  .eb-visual { display: none; }
+}

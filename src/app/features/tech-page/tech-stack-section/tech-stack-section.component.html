@@ -1,0 +1,19 @@
+<section class="tech-stack-section">
+  <div class="container">
+    <div class="stack-grid">
+      <div class="stack-category" *ngFor="let stack of stacks">
+        <h3 class="stack-title">{{ stack.title }}</h3>
+        <div class="stack-items">
+          <div class="stack-card glass-card" *ngFor="let item of stack.items">
+            <div class="item-icon">{{ item.icon }}</div>
+            <div class="item-info">
+              <h4>{{ item.name }}</h4>
+              <p>{{ item.level }}</p>
+            </div>
+            <div class="glow-hover"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
